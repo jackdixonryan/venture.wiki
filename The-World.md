@@ -23,4 +23,3 @@ world.globalParameters.addGlobalParameter({ day: 0 });
 world.globalParameters.getAll(); // -> { day: 0 }
 ``` 
 That's it! You will now have access to that global parameter everywhere else in Venture. Venture has an automatic inheritance system, which means that every item, character, locations, and more, will automatically read global parameters when you reference them.
-# API Documentation
