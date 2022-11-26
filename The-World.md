@@ -1,7 +1,7 @@
 # Introduction
 One of the central aspects of venture is the concept of the world. Think of the world object as your top-level access point to the stories you are creating. You might create a small world based on a smaller game, or a large world that you intend to fill with all kinds of things. 
 ```javascript
-const smallWorld = new World({ name: "1000 West Street, unit 3b });
+const smallWorld = new World({ name: "1000 West Street, unit 3b" });
 const hugeWorld = new World({ name: "Middle Earth" });
 ```
 You can add some flavor to your world, by creating a little description text.
